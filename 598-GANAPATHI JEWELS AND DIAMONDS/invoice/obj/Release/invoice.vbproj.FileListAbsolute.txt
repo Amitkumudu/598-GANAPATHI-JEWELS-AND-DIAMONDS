@@ -1,0 +1,301 @@
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\invoice.exe.manifest
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\invoice.application
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\invoice.exe
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\invoice.pdb
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\invoice.xml
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\FlashControlV71.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\stdole.dll
+D:\JM 916\Invoice\ALAIN\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.Form1.resources
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.Resources.resources
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.exe.manifest
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.application
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.exe
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.xml
+D:\JM 916\Invoice\ALAIN\invoice\obj\Release\invoice.pdb
+G:\ALAIN\invoice\obj\Release\invoice.exe
+G:\ALAIN\invoice\obj\Release\invoice.xml
+G:\ALAIN\invoice\obj\Release\invoice.pdb
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.exe
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.xml
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.pdb
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\invoice.exe.manifest
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\invoice.application
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\invoice.exe
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\invoice.pdb
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\invoice.xml
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\System.Web.Services.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\FlashControlV71.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\stdole.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.Form1.resources
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.Resources.resources
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.exe.manifest
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.application
+C:\passion\Invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\update\invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.exe
+D:\update\invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.xml
+D:\update\invoice\sk-yashwantpur-new\invoice\obj\Release\invoice.pdb
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.exe
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.xml
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.pdb
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\invoice.exe.manifest
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\invoice.application
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\invoice.exe
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\invoice.pdb
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\invoice.xml
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\FlashControlV71.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\stdole.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.Form1.resources
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.Resources.resources
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.exe.manifest
+D:\JM 916\Invoice\SK - YESVANTPUR\sk-yashwantpur-new\invoice\obj\Release\invoice.application
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.exe
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.xml
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.pdb
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.application
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.exe
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.pdb
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.xml
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\stdole.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\update\invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.application
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.exe
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.xml
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.pdb
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\invoice.application
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\invoice.exe
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\invoice.pdb
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\invoice.xml
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\stdole.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\final gst invoices\Ganapathi Jewellers\invoice\obj\Release\invoice.application
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.exe
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.xml
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.pdb
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.application
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.exe
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.pdb
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\invoice.xml
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\stdole.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\NEW invoice\Ganapathi Jewellers\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.pdb
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.application
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.pdb
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.Shared.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\FlashControlV71.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\stdole.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\ShockwaveFlashObjects.dll
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.Form1.resources
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.Resources.resources
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.application
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\updated invoice_2024\598-Ganapathi Jewellers-rajajinagar\598-Ganapathi Jewellers-rajajinagar\invoice\obj\Release\invoice.application
